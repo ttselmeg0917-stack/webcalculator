@@ -1,0 +1,14 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;   /* Хэвтээ голлуулна */
+    align-items: center;       /* Босоо голлуулна */
+    min-height: 100vh;         /* Бүтэн дэлгэцийн өндөр */
+    background-color: #EBEBEB;
+    margin: 0;
+}
